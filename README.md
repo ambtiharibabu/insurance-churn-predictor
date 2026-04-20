@@ -214,5 +214,3 @@ insurance-churn-predictor/
 
 **Haribabu Ambati** · MSBA, Wichita State University (May 2026)  
 [GitHub](https://github.com/ambtiharibabu) · [LinkedIn](https://linkedin.com/in/haribabu-ambati)
-
-*Work-authorized on OPT beginning July 2026. Open to Data Scientist, ML Engineer, and Analytics roles.*
